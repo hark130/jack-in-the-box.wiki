@@ -1,0 +1,14 @@
+# Release
+
+## Steps
+
+1. Run the linters on `dev`
+1. Update CHANGELOG
+    1. Copy empty `[Unreleased]` headers to the top
+    1. Change old `[Unreleased]` to `[X.Y.Z] - YYYY-MM-DD`
+    1. Remove empty headers from `[X.Y.Z] - YYYY-MM-DD`
+1. Update `pyproject.toml` version
+1. Merge `dev` into `main`
+1. `python -m build`
+1. Source control the JITB.whl in `dist`
+1. Tag/release `main`
