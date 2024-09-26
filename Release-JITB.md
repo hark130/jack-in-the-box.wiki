@@ -22,4 +22,8 @@
     1. Change the "Target:" dropdown to `main`
     1. Type "vX.Y.Z" in the "Release title" field
     1. Type a release description: "See `CHANGELOG.md` for release notes."
+    1. Click the green "Publish release" button
+    1. 
+    1. 
+    1. 
     1. 
