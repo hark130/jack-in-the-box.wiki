@@ -9,6 +9,8 @@
     1. Remove empty headers from `[X.Y.Z] - YYYY-MM-DD`
 1. Update `pyproject.toml` version
 1. Merge `dev` into `main`
-1. `python -m build`
-1. Source control the JITB.whl in `dist`
+1. Replace the wheel
+    1. `git rm dist/jitb-*.whl`
+    1. `python -m build`
+    1. `git add -f dist/jitb-*.whl`
 1. Tag/release `main`
