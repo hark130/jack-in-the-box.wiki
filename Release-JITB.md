@@ -2,6 +2,7 @@
 
 ## Steps
 
+1. Run the test cases: `python -m test`
 1. Run the linters on `dev`
     1. `pycodestyle --max-line-length=100 ./`
     1. `./devops/scripts/run_pylint.sh`
