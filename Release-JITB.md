@@ -3,6 +3,8 @@
 ## Steps
 
 1. Run the linters on `dev`
+    1. `pycodestyle --max-line-length=100 ./`
+    1. `./devops/scripts/run_pylint.sh`
 1. Update CHANGELOG
     1. Copy empty `[Unreleased]` headers to the top
     1. Change old `[Unreleased]` to `[X.Y.Z] - YYYY-MM-DD`
