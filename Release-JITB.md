@@ -12,10 +12,7 @@
     1. Remove empty headers from `[X.Y.Z] - YYYY-MM-DD`
 1. Update `pyproject.toml` version
 1. Merge `dev` into `main`
-1. Replace the wheel
-    1. `git rm dist/jitb-*.whl`
-    1. `python -m build`
-    1. `git add -f dist/jitb-*.whl`
+1. Build the wheel: `python -m build`
 1. Tag and release
     1. Click the green "Create a new release" button
     1. Click "Choose a tag" dropdown, type "vX.Y.Z" in the new tag field, and click "+ Create new tag:"
