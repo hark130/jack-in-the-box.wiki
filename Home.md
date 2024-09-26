@@ -1,3 +1,3 @@
 Welcome to the jack-in-the-box wiki!
 
-[Release JITB](Release_JITB)
+[Release JITB](#Release_JITB)
