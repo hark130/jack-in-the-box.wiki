@@ -18,7 +18,7 @@
     1. `git add -f dist/jitb-*.whl`
 1. Tag and release
     1. Click the green "Create a new release" button
-    1. Click "Choose a tag" dropdown and type "vX.Y.Z" in the new tag field
+    1. Click "Choose a tag" dropdown, type "vX.Y.Z" in the new tag field, and click "+ Create new tag:"
     1. Change the "Target:" dropdown to `main`
     1. Type "vX.Y.Z" in the "Release title" field
     1. Type a release description: "See `CHANGELOG.md` for release notes."
