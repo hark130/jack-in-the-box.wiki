@@ -10,6 +10,7 @@
     1. Copy empty `[Unreleased]` headers to the top
     1. Change old `[Unreleased]` to `[X.Y.Z] - YYYY-MM-DD`
     1. Remove empty headers from `[X.Y.Z] - YYYY-MM-DD`
+    1. Update release links at the bottom
 1. Update `pyproject.toml` version
 1. Merge `dev` into `main`
 1. Build the wheel: `python -m build`
